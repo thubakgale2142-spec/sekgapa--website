@@ -1,0 +1,383 @@
+/* 
+Name: Wellcome
+Date: 14-07-2025
+
+ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: #333;
+    color: white;
+    padding: 1em;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1em;
+}
+
+nav li {
+    border-top: none;
+}
+
+nav li a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    background-color: #fff;
+    padding: 2em;
+    font-size: 1.1em;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#product1,
+#product2,
+#product3,
+#product4,
+#product5,
+#product6 {
+    margin-bottom: 2em;
+}
+
+.tel-link {
+    color: #00f;
+    text-decoration: none;
+}
+
+.hours {
+    list-style: square;
+    margin-bottom: 1em;
+}
+
+.map {
+    width: 100%;
+    height: 300px;
+    border: 1px solid #ccc;
+}
+
+.action {
+    color: red;
+    font-weight: bold;
+}
+
+.external-link {
+    color: green;
+    text-decoration: underline;
+}
+
+.round {
+    border-radius: 8px;
+}
+/* hero image styling */
+section img {
+	max-width: 100%;
+	max-height: 290px;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+
+
+
+
+/* logo image style */
+header img {
+	max-width: 150px;
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =============================
+   RESET (Requirement: Update reset to include figure & figcaption)
+============================= */
+body, h1, h2, h3, h4, h5, h6, p, ul, li, figure, figcaption {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =============================
+   GLOBAL STYLES
+============================= */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  padding: 0;
+  margin: 0;
+}
+
+header, footer {
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+}
+
+header h1, footer p {
+  margin: 0;
+}
+
+/* Requirement: Style navigation for mobile */
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  margin: 0.5rem 0; /* Requirement: nav li style rule for mobile */
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* =============================
+   PROMO DIV (Requirement: Add div on homepage, apply gradient in tablet)
+============================= */
+#promo {
+  padding: 1rem;
+  background: #cce7ff;
+  text-align: center;
+}
+
+/* Requirement: Apply text shadow to h3 inside mobile div */
+#promo h3 {
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* =============================
+   FIGURE & IMAGES (Requirement: Add figure + figcaption)
+============================= */
+figure {
+  margin: 1rem auto;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  color: #555;
+}
+
+/* =============================
+   ARTICLE STYLING (Requirement: Product.html formatting)
+============================= */
+article {
+  padding: 1rem; /* Requirement: add padding */
+  border: 1px solid #ddd;
+  margin: 1rem 0;
+}
+
+article h3 {
+  text-align: center; /* Requirement: center-align h3 */
+  font-size: 1.2rem;
+}
+
+article img {
+  display: block;
+  margin: 0 auto; /* Requirement: center-align images */
+  max-width: 100%;
+}
+
+/* Requirement: Background color for 2nd article only */
+article:nth-of-type(2) {
+  background-color: #f5f5f5;
+}
+
+/* Requirement: Left margin to UL inside articles */
+article ul {
+  margin-left: 1.5rem;
+}
+
+/* =============================
+   ASIDE (Requirement: Add aside below articles)
+============================= */
+aside {
+  padding: 1rem;
+  background: #eef;
+  border: 1px solid #ccc;
+  margin: 1rem 0;
+  /* Requirement: spans columns in desktop layout (see desktop media query) */
+}
+
+/* =============================
+   MOBILE CLASS (Requirement: apply to h4 with telephone link)
+============================= */
+.mobile {
+  display: block;
+  text-align: center;
+  background: #eee;
+  padding: 0.5rem;
+}
+
+/* =============================
+   TABLET VIEWPORT (Requirement: Create media query for tablets)
+============================= */
+@media (min-width: 600px) and (max-width: 1024px) {
+  /* Requirement: nav horizontal for tablet */
+  nav ul {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+  }
+
+  /* Requirement: border between links */
+  nav li {
+    border-right: 1px solid #ccc;
+    padding: 0.5rem;
+  }
+
+  nav li:last-child {
+    border-right: none;
+  }
+
+  /* Requirement: multiple-column grid layout */
+  main.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  /* Requirement: remove sticky position for header */
+  header {
+    position: static;
+  }
+
+  /* Requirement: linear gradient for promo div */
+  #promo {
+    background: linear-gradient(to right, #66ccff, #ffffff);
+  }
+
+  /* Requirement: reset map to default height/width */
+  iframe {
+    width: auto;
+    height: auto;
+  }
+}
+
+/* =============================
+   DESKTOP VIEWPORT (Requirement: Create media query for desktop)
+============================= */
+@media (min-width: 1025px) {
+  /* Requirement: header + nav unified */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  nav li a {
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    color: #fff;
+  }
+
+  /* Requirement: hover pseudo-class for nav links */
+  nav li a:hover {
+    background: #fff;
+    color: #333;
+    border-radius: 5px;
+  }
+
+  /* Requirement: multiple-column layout */
+  main.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  /* Requirement: aside spans all 3 columns */
+  aside {
+    grid-column: span 3;
+  }
+
+  /* Requirement: increase size of h3 in article */
+  article h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* =============================
+   LARGE DESKTOP VIEWPORT (Requirement: Create media query for large desktops)
+============================= */
+@media (min-width: 1440px) {
+  main.grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* =============================
+   PRINT VIEWPORT (Requirement: Create media query for print)
+============================= */
+@media print {
+  /* Requirement: hide nav, footer, promo */
+  nav, footer, #promo {
+    display: none;
+  }
+ 
+  /* Requirement: adjust font for print */
+  body {
+    font-size: 12pt;
+  }
+}
+
